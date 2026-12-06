@@ -4192,5 +4192,94 @@
       "marieEve": 0,
       "mia": 0
     }
+  },
+  {
+    "id": "cubes-d-orignal-a-la-mijoteuse",
+    "name": "Cubes d'orignal à la mijoteuse",
+    "summary": "Un ragoût de mijoteuse tout simple où l'orignal (ou le bœuf) cuit six heures avec carottes, patates et céleri dans une sauce tomate à l'oignon.",
+    "time": 380,
+    "servings": 4,
+    "difficulty": "easy",
+    "mainIngredient": "beef",
+    "cuisine": "Québécoise",
+    "tags": [
+      "mijoteuse",
+      "ragoût",
+      "gibier",
+      "orignal",
+      "bœuf"
+    ],
+    "source": "plumedelune",
+    "ingredients": [
+      {
+        "name": "orignal ou bœuf en cubes",
+        "quantity": "1",
+        "unit": "lb"
+      },
+      {
+        "name": "carottes moyennes en cubes",
+        "quantity": "3",
+        "unit": ""
+      },
+      {
+        "name": "pommes de terre moyennes en cubes",
+        "quantity": "2",
+        "unit": ""
+      },
+      {
+        "name": "oignon moyen haché grossièrement",
+        "quantity": "1",
+        "unit": ""
+      },
+      {
+        "name": "branches de céleri",
+        "quantity": "3",
+        "unit": ""
+      },
+      {
+        "name": "vin rouge",
+        "quantity": "1/4",
+        "unit": "tasse"
+      },
+      {
+        "name": "sachet de soupe à l'oignon Lipton (39 g)",
+        "quantity": "1",
+        "unit": ""
+      },
+      {
+        "name": "boîte de pâte de tomates (156 ml)",
+        "quantity": "1",
+        "unit": ""
+      },
+      {
+        "name": "eau",
+        "quantity": "1 1/3",
+        "unit": "tasse"
+      },
+      {
+        "name": "sel et poivre",
+        "quantity": "",
+        "unit": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Mélanger dans la mijoteuse les cubes d'orignal (ou de bœuf) et les légumes."
+      },
+      {
+        "instruction": "Mélanger ensemble le vin rouge, la soupe à l'oignon, la pâte de tomates et l'eau. (Variante de l'auteure : omettre le vin et ajouter un peu plus d'eau.)"
+      },
+      {
+        "instruction": "Verser le mélange sur les cubes de viande et mélanger."
+      },
+      {
+        "instruction": "Cuire 6 heures à haute température et servir."
+      }
+    ],
+    "ratings": {
+      "johnny": 0,
+      "marieEve": 0,
+      "mia": 0
+    }
   }
 ]
