@@ -4089,5 +4089,108 @@
       "marieEve": 0,
       "mia": 0
     }
+  },
+  {
+    "id": "vietnamese-lemongrass-roast-chicken",
+    "name": "Vietnamese Lemongrass Roast Chicken",
+    "summary": "A whole spatchcocked chicken with lemongrass, fish sauce and garlic rubbed under the skin, roasted until the skin is crisp and caramelized.",
+    "time": 80,
+    "servings": 4,
+    "difficulty": "medium",
+    "mainIngredient": "chicken",
+    "cuisine": "Vietnamese",
+    "tags": [
+      "roast",
+      "make-ahead",
+      "marinated"
+    ],
+    "source": "Claude",
+    "ingredients": [
+      {
+        "name": "whole chicken",
+        "quantity": "1.8",
+        "unit": "kg"
+      },
+      {
+        "name": "lemongrass stalks, finely minced",
+        "quantity": "4",
+        "unit": ""
+      },
+      {
+        "name": "garlic cloves, minced",
+        "quantity": "8",
+        "unit": ""
+      },
+      {
+        "name": "shallots, minced",
+        "quantity": "3",
+        "unit": ""
+      },
+      {
+        "name": "fish sauce",
+        "quantity": "4",
+        "unit": "tbsp"
+      },
+      {
+        "name": "brown sugar",
+        "quantity": "3",
+        "unit": "tbsp"
+      },
+      {
+        "name": "soy sauce",
+        "quantity": "1.5",
+        "unit": "tbsp"
+      },
+      {
+        "name": "neutral oil",
+        "quantity": "3",
+        "unit": "tbsp"
+      },
+      {
+        "name": "black pepper",
+        "quantity": "1.5",
+        "unit": "tsp"
+      },
+      {
+        "name": "Thai chilies, minced (optional)",
+        "quantity": "2",
+        "unit": ""
+      },
+      {
+        "name": "limes",
+        "quantity": "2",
+        "unit": ""
+      },
+      {
+        "name": "cilantro and green onion, chopped",
+        "quantity": "0.5",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Spatchcock the chicken: cut out the backbone with kitchen shears, flip it, and press the breastbone flat."
+      },
+      {
+        "instruction": "Mix the lemongrass, garlic, shallots, fish sauce, brown sugar, soy sauce, oil, pepper and chilies until the sugar dissolves."
+      },
+      {
+        "instruction": "Loosen the skin over the breasts and thighs, push half the marinade under the skin, and rub the rest all over. Refrigerate uncovered overnight, or at least 4 hours."
+      },
+      {
+        "instruction": "Take the chicken out 30 minutes before cooking. Heat the oven to 220°C. Set it skin-side up on a rack over a foil-lined sheet pan and scrape off big chunks of lemongrass from the skin."
+      },
+      {
+        "instruction": "Roast 45 to 55 minutes, until the thickest part of the thigh reads 74°C. Tent with foil for the last 15 minutes if the skin darkens too fast."
+      },
+      {
+        "instruction": "Rest 10 minutes, carve, pour the pan juices over, and top with cilantro and green onion. Serve with lime wedges, rice and nuoc cham (3 tbsp each fish sauce, sugar and lime juice, 6 tbsp warm water, 1 garlic clove, 1 chili)."
+      }
+    ],
+    "ratings": {
+      "johnny": 0,
+      "marieEve": 0,
+      "mia": 0
+    }
   }
 ]
