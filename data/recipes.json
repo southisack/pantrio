@@ -2424,7 +2424,7 @@
   {
     "id": "chicken-shawarma",
     "name": "Chicken Shawarma",
-    "summary": "Sliced chicken breast marinated an hour in seven spices and lemon, pan-cooked, then rolled in warm flatbread with hummus and a crisp parsley-cilantro salad.",
+    "summary": "Chicken soaked in lemon and seven spices, rolled up warm with hummus and a pile of herbs. Grab napkins.",
     "time": 40,
     "servings": 2,
     "difficulty": "easy",
@@ -2539,7 +2539,7 @@
   {
     "id": "napa-cabbage-leek-spicy-chicken-rice-porridge",
     "name": "Napa Cabbage & Leek Spicy Chicken Rice Porridge",
-    "summary": "A one-pot spicy rice porridge from napa cabbage, leeks and shredded chicken, built to use whatever vegetables are on hand.",
+    "summary": "Chicken, rice and a spoonful of gochujang, simmered until cozy. That half cabbage in the fridge finally gets a job.",
     "time": 40,
     "servings": 2,
     "difficulty": "easy",
@@ -2708,7 +2708,7 @@
   {
     "id": "nam-khao-lao-crispy-rice-salad",
     "name": "Nam Khao (Lao Crispy Rice Salad)",
-    "summary": "Curry-spiced rice balls fried until crunchy, crumbled and tossed with cured pork, herbs and lime, then wrapped in lettuce. Crunchy, sour and salty all at once.",
+    "summary": "Crispy curried rice crumbled with cured pork, lime and herbs, then wrapped in lettuce. Crunchy, sour, salty, gone.",
     "time": 75,
     "servings": 6,
     "difficulty": "medium",
@@ -3003,7 +3003,7 @@
   {
     "id": "la-short-rib-gui-la-galbi",
     "name": "LA Short Rib Gui (LA Galbi)",
-    "summary": "Flanken-cut short ribs in a pear-and-soy marinade for 12 hours to a day, then a quick, gentle pan sear (35 minutes active).",
+    "summary": "Short ribs that spend the night in pear and soy, then hit the pan. Start a day ahead. Worth the wait.",
     "time": 35,
     "servings": 2,
     "difficulty": "easy",
@@ -3115,7 +3115,7 @@
   {
     "id": "doenjang-marinated-pork-gui",
     "name": "Doenjang-Marinated Pork Gui",
-    "summary": "Thin pork belly coated in doenjang and wine for a deeper, nuttier, more savory sear.",
+    "summary": "Thin pork belly brushed with doenjang until it goes nutty and golden. Bacon's more interesting cousin.",
     "time": 20,
     "servings": 2,
     "difficulty": "easy",
@@ -3184,7 +3184,7 @@
   {
     "id": "cucumber-saengchae-oi-saengchae",
     "name": "Cucumber Saengchae (Oi-Saengchae)",
-    "summary": "Salted, rinsed cucumber half-moons tossed in a sharp gochugaru-vinegar sauce; serves 2 to 4.",
+    "summary": "Cold cucumber, sharp vinegar and a good kick of chili. The crunchy break between bites of rich grilled meat.",
     "time": 20,
     "servings": 2,
     "difficulty": "easy",
@@ -3267,7 +3267,7 @@
   {
     "id": "doenjang-napa-cabbage-namul-doenjang-baechu-namul",
     "name": "Doenjang Napa Cabbage Namul (Doenjang Baechu Namul)",
-    "summary": "Quick-blanched napa cabbage, iced, squeezed dry and massaged with doenjang, soy sauce and sesame oil; serves 2 to 4.",
+    "summary": "Soft cabbage massaged with doenjang and sesame. Cabbage has never been treated this well.",
     "time": 25,
     "servings": 2,
     "difficulty": "easy",
@@ -3346,7 +3346,7 @@
   {
     "id": "bean-sprout-namul-kongnamul",
     "name": "Bean Sprout Namul (Kongnamul)",
-    "summary": "Soybean sprouts boiled 2 minutes and tossed in garlic, scallion and sesame oil, with spicy, tangy and mung bean variations; serves 2 to 4.",
+    "summary": "Crunchy sprouts tossed with garlic and sesame. A small bowl that makes plain rice a lot less plain.",
     "time": 20,
     "servings": 2,
     "difficulty": "easy",
@@ -3446,7 +3446,7 @@
   {
     "id": "spinach-namul-sigeumchi-namul",
     "name": "Spinach Namul (Sigeumchi Namul)",
-    "summary": "Spinach blanched for 20 seconds, iced and dressed in soy sauce, sesame oil and ground sesame seeds; keeps 2 days in the fridge.",
+    "summary": "The side everyone picks at before dinner is ready. Spinach, soy and plenty of sesame.",
     "time": 20,
     "servings": 2,
     "difficulty": "easy",
@@ -3525,7 +3525,7 @@
   {
     "id": "ssamjang-korean-spicy-dipping-sauce",
     "name": "Ssamjang (Korean Spicy Dipping Sauce)",
-    "summary": "Doenjang and gochujang dipping sauce for grilled meat, rice and lettuce wraps; keeps about 10 days chilled, best fresh.",
+    "summary": "Salty, sweet and a little spicy: the reason lettuce wraps exist. Keeps ten days, if it lasts that long.",
     "time": 5,
     "servings": 4,
     "difficulty": "easy",
@@ -3598,7 +3598,7 @@
   {
     "id": "korean-bbq-spread",
     "name": "Korean BBQ Spread",
-    "summary": "Three grilled meats (Gwangyang bulgogi, LA galbi, doenjang pork) with ssamjang and four cold or blanched sides; start the galbi the night before.",
+    "summary": "Three grilled meats, four cold sides and one very full table. Start the galbi the night before.",
     "time": 120,
     "servings": 2,
     "difficulty": "medium",
@@ -3992,96 +3992,96 @@
     "source": "Cookbook (Région: Coahuila)",
     "ingredients": [
       {
-        "name": "grosses tomates hachées",
+        "name": "large tomatoes, chopped",
         "quantity": "2",
         "unit": ""
       },
       {
-        "name": "huile de maïs",
+        "name": "corn oil",
         "quantity": "4",
-        "unit": "c. à soupe"
+        "unit": "tbsp"
       },
       {
-        "name": "poulets de 2 kg découpés",
+        "name": "chickens (2 kg each), cut into pieces",
         "quantity": "2",
         "unit": ""
       },
       {
-        "name": "brins de persil ciselés",
+        "name": "sprigs of parsley, finely chopped",
         "quantity": "2",
         "unit": ""
       },
       {
-        "name": "chorizo tranché",
+        "name": "chorizo, sliced",
         "quantity": "500",
         "unit": "g"
       },
       {
-        "name": "jambon haché",
+        "name": "ham, chopped",
         "quantity": "500",
         "unit": "g"
       },
       {
-        "name": "vin blanc sec ou vinaigre de xérès",
+        "name": "dry white wine or sherry vinegar",
         "quantity": "1",
         "unit": "l"
       },
       {
-        "name": "sucre en poudre",
+        "name": "caster sugar",
         "quantity": "1",
-        "unit": "c. à soupe"
+        "unit": "tbsp"
       },
       {
-        "name": "clous de girofle en poudre",
+        "name": "ground cloves",
         "quantity": "1",
-        "unit": "pincée"
+        "unit": "pinch"
       },
       {
-        "name": "cannelle en poudre",
+        "name": "ground cinnamon",
         "quantity": "1",
-        "unit": "pincée"
+        "unit": "pinch"
       },
       {
-        "name": "poivre noir",
+        "name": "black pepper",
         "quantity": "1",
-        "unit": "pincée"
+        "unit": "pinch"
       },
       {
-        "name": "noix muscade en poudre",
+        "name": "ground nutmeg",
         "quantity": "1",
-        "unit": "pincée"
+        "unit": "pinch"
       },
       {
-        "name": "raisins secs",
+        "name": "raisins",
         "quantity": "60",
         "unit": "g"
       },
       {
-        "name": "amandes",
+        "name": "almonds",
         "quantity": "50",
         "unit": "g"
       },
       {
-        "name": "sel de mer",
+        "name": "sea salt",
         "quantity": "",
         "unit": ""
       }
     ],
     "steps": [
       {
-        "instruction": "Dans le bol d'un mixeur, réduire les tomates en purée."
+        "instruction": "Purée the tomatoes in a blender."
       },
       {
-        "instruction": "Dans une sauteuse, chauffer l'huile et ajouter les morceaux de poulet. Ajouter les tomates, l'ail et le persil. Cuire à feu moyen 10 à 15 minutes, en retournant les morceaux de poulet de temps à autre."
+        "instruction": "Heat the oil in a sauté pan and add the chicken pieces. Add the tomatoes, garlic and parsley. Cook over medium heat for 10 to 15 minutes, turning the chicken now and then."
       },
       {
-        "instruction": "Ajouter le chorizo et le jambon et cuire encore 5 minutes. Verser le vin blanc et poursuivre la cuisson pour réduire le jus."
+        "instruction": "Add the chorizo and ham and cook 5 more minutes. Pour in the white wine and keep cooking to reduce the liquid."
       },
       {
-        "instruction": "Incorporer le sucre, les clous de girofle, la cannelle, le poivre, la noix muscade, les raisins secs et les amandes. Saler. Réduire le feu et cuire 15 minutes ou jusqu'à ce que le poulet soit bien cuit et le jus suffisamment épais."
+        "instruction": "Stir in the sugar, cloves, cinnamon, pepper, nutmeg, raisins and almonds. Salt. Lower the heat and cook 15 minutes, or until the chicken is cooked through and the sauce is thick enough."
       },
       {
-        "instruction": "Disposer un morceau de poulet sur chaque assiette. Napper de sauce et servir avec du riz ou de la salade."
+        "instruction": "Put a piece of chicken on each plate. Spoon the sauce over and serve with rice or salad."
       }
     ],
     "ratings": {
@@ -4196,84 +4196,84 @@
   {
     "id": "cubes-d-orignal-a-la-mijoteuse",
     "name": "Cubes d'orignal à la mijoteuse",
-    "summary": "Un ragoût de mijoteuse tout simple où l'orignal (ou le bœuf) cuit six heures avec carottes, patates et céleri dans une sauce tomate à l'oignon.",
+    "summary": "Moose, or beef, left alone for six hours with carrots, potatoes and tomato. The slow cooker does everything but set the table.",
     "time": 380,
     "servings": 4,
     "difficulty": "easy",
     "mainIngredient": "beef",
-    "cuisine": "Québécoise",
+    "cuisine": "Québécois",
     "tags": [
-      "mijoteuse",
-      "ragoût",
-      "gibier",
-      "orignal",
-      "bœuf"
+      "slow-cooker",
+      "stew",
+      "game",
+      "moose",
+      "beef"
     ],
     "source": "plumedelune",
     "ingredients": [
       {
-        "name": "orignal ou bœuf en cubes",
+        "name": "moose or beef, cubed",
         "quantity": "1",
         "unit": "lb"
       },
       {
-        "name": "carottes moyennes en cubes",
+        "name": "medium carrots, cubed",
         "quantity": "3",
         "unit": ""
       },
       {
-        "name": "pommes de terre moyennes en cubes",
+        "name": "medium potatoes, cubed",
         "quantity": "2",
         "unit": ""
       },
       {
-        "name": "oignon moyen haché grossièrement",
+        "name": "medium onion, roughly chopped",
         "quantity": "1",
         "unit": ""
       },
       {
-        "name": "branches de céleri",
+        "name": "celery stalks",
         "quantity": "3",
         "unit": ""
       },
       {
-        "name": "vin rouge",
+        "name": "red wine",
         "quantity": "1/4",
-        "unit": "tasse"
+        "unit": "cup"
       },
       {
-        "name": "sachet de soupe à l'oignon Lipton (39 g)",
+        "name": "packet Lipton onion soup mix (39 g)",
         "quantity": "1",
         "unit": ""
       },
       {
-        "name": "boîte de pâte de tomates (156 ml)",
+        "name": "can tomato paste (156 ml)",
         "quantity": "1",
         "unit": ""
       },
       {
-        "name": "eau",
+        "name": "water",
         "quantity": "1 1/3",
-        "unit": "tasse"
+        "unit": "cups"
       },
       {
-        "name": "sel et poivre",
+        "name": "salt and pepper",
         "quantity": "",
-        "unit": "au goût"
+        "unit": "to taste"
       }
     ],
     "steps": [
       {
-        "instruction": "Mélanger dans la mijoteuse les cubes d'orignal (ou de bœuf) et les légumes."
+        "instruction": "Put the moose (or beef) and vegetables in the slow cooker and mix."
       },
       {
-        "instruction": "Mélanger ensemble le vin rouge, la soupe à l'oignon, la pâte de tomates et l'eau. (Variante de l'auteure : omettre le vin et ajouter un peu plus d'eau.)"
+        "instruction": "Stir together the red wine, onion soup mix, tomato paste and water. (The author's variation: skip the wine and add a little more water.)"
       },
       {
-        "instruction": "Verser le mélange sur les cubes de viande et mélanger."
+        "instruction": "Pour over the meat and mix."
       },
       {
-        "instruction": "Cuire 6 heures à haute température et servir."
+        "instruction": "Cook on high for 6 hours, then serve."
       }
     ],
     "ratings": {
