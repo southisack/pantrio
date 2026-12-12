@@ -1,0 +1,228 @@
+{
+  "piri-piri-chicken": [
+    [{"ingredient": "butter"}, {"ingredient": "oil"}, {"ingredient": "garlic cloves"}, {"ingredient": "raw bacon"}, {"ingredient": "piri piri sauce"}, {"ingredient": "dried oregano"}, {"ingredient": "paprika"}],
+    [{"ingredient": "whole chicken"}, {"unlisted": "salt"}],
+    [{"made": "the chicken", "step": 2}],
+    [{"made": "the sauce", "step": 1}, {"made": "the chicken", "step": 3}]
+  ],
+  "pork-souvlaki": [
+    [{"ingredient": "pork tenderloin"}],
+    [{"ingredient": "white wine vinegar"}, {"ingredient": "olive oil"}, {"ingredient": "garlic cloves"}, {"ingredient": "Dijon mustard"}, {"ingredient": "dried oregano"}, {"ingredient": "paprika"}, {"ingredient": "salt"}, {"ingredient": "ground pepper"}, {"made": "the pork", "step": 1}],
+    [{"made": "the pork", "step": 2}, {"ingredient": "red onion"}],
+    [{"ingredient": "lemon"}]
+  ],
+  "antipasto-salad": [
+    [{"ingredient": "hearts of palm"}, {"ingredient": "baby corn"}, {"ingredient": "bell pepper"}, {"ingredient": "tomato"}, {"ingredient": "cucumber"}, {"ingredient": "olives"}],
+    [{"ingredient": "halloumi cheese"}, {"unlisted": "dried oregano"}],
+    [{"ingredient": "red wine vinegar"}, {"ingredient": "oil"}, {"ingredient": "Dijon mustard"}, {"ingredient": "sugar"}, {"unlisted": "salt"}, {"unlisted": "pepper"}],
+    [{"made": "the vegetables", "step": 1}, {"made": "the halloumi", "step": 2}, {"made": "the dressing", "step": 3}]
+  ],
+  "love-salad": [
+    [{"ingredient": "garlic clove"}, {"ingredient": "fresh ginger"}, {"ingredient": "olive oil", "note": "2 tbsp first, then the rest"}, {"ingredient": "soy sauce"}, {"ingredient": "honey"}],
+    [{"ingredient": "cooked rice"}, {"ingredient": "bean sprouts"}, {"ingredient": "celery stalks"}, {"ingredient": "red bell pepper"}, {"ingredient": "baby spinach"}, {"ingredient": "mushrooms"}, {"ingredient": "cashews"}, {"ingredient": "raisins"}, {"ingredient": "parsley"}],
+    [{"made": "the dressing", "step": 1}, {"made": "the salad", "step": 2}, {"unlisted": "pepper"}]
+  ],
+  "italian-pasta-salad": [
+    [{"ingredient": "penne pasta"}, {"unlisted": "salt"}],
+    [{"ingredient": "oil"}, {"ingredient": "red wine vinegar"}, {"ingredient": "maple syrup"}, {"ingredient": "Dijon mustard"}, {"ingredient": "Italian seasoning"}],
+    [{"made": "the pasta", "step": 1}, {"ingredient": "romaine lettuce"}, {"ingredient": "salami slices"}, {"ingredient": "cherry tomatoes"}, {"ingredient": "red onion"}]
+  ],
+  "pickles": [
+    [{"ingredient": "water"}, {"ingredient": "white vinegar"}, {"ingredient": "honey"}],
+    [{"ingredient": "Lebanese cucumbers"}]
+  ],
+  "fried-pork-cilantro-meatballs": [
+    [{"ingredient": "ground pork"}, {"ingredient": "fresh cilantro"}, {"ingredient": "garlic cloves"}, {"ingredient": "soy sauce"}, {"ingredient": "sesame oil"}, {"ingredient": "egg"}, {"ingredient": "breadcrumbs"}],
+    [{"ingredient": "oil"}, {"made": "the meatballs", "step": 1}],
+    []
+  ],
+  "burrito-bowl": [
+    [{"ingredient": "ground beef"}, {"ingredient": "onion"}],
+    [{"ingredient": "chili powder"}, {"ingredient": "cumin"}, {"ingredient": "garlic powder"}, {"unlisted": "salt"}, {"unlisted": "pepper"}, {"ingredient": "salsa"}],
+    [{"ingredient": "cooked rice"}, {"made": "the beef mixture", "step": 2}, {"ingredient": "canned black beans"}, {"ingredient": "canned corn"}, {"ingredient": "shredded cheese"}, {"ingredient": "sour cream"}, {"ingredient": "avocado"}, {"ingredient": "fresh cilantro"}, {"ingredient": "lime"}]
+  ],
+  "bbq-pork-ribs": [
+    [{"ingredient": "pork back ribs"}, {"ingredient": "brown sugar"}, {"ingredient": "paprika"}, {"ingredient": "garlic powder"}, {"ingredient": "onion powder"}, {"ingredient": "dry mustard"}, {"ingredient": "cayenne pepper"}, {"ingredient": "salt"}],
+    [{"made": "the ribs", "step": 1}],
+    [{"ingredient": "ketchup"}, {"ingredient": "apple cider vinegar"}, {"ingredient": "Worcestershire sauce"}, {"ingredient": "honey"}, {"ingredient": "hot sauce"}],
+    [{"made": "the ribs", "step": 2}, {"made": "the sauce", "step": 3}]
+  ],
+  "tuna-bread-cups": [
+    [{"ingredient": "sandwich bread slices"}],
+    [{"ingredient": "canned tuna"}, {"ingredient": "mayonnaise"}, {"ingredient": "celery stalk"}, {"ingredient": "red onion"}, {"ingredient": "Dijon mustard"}, {"ingredient": "lemon juice"}, {"unlisted": "salt"}, {"unlisted": "pepper"}],
+    [{"made": "the bread cups", "step": 1}, {"made": "the tuna mixture", "step": 2}, {"ingredient": "shredded cheese"}],
+    []
+  ],
+  "deep-dish-pizza": [
+    [{"ingredient": "olive oil"}, {"ingredient": "pizza dough"}],
+    [{"ingredient": "Italian sausage"}, {"ingredient": "garlic cloves"}, {"ingredient": "canned crushed tomatoes"}, {"ingredient": "dried oregano"}, {"ingredient": "dried basil"}, {"ingredient": "red pepper flakes"}],
+    [{"ingredient": "shredded mozzarella"}, {"made": "the dough", "step": 1}, {"made": "the sausage sauce", "step": 2}, {"ingredient": "Parmesan cheese"}],
+    []
+  ],
+  "lemon-chicken": [
+    [{"ingredient": "bone-in chicken thighs"}, {"unlisted": "salt"}, {"unlisted": "pepper"}, {"ingredient": "olive oil"}],
+    [{"ingredient": "garlic cloves"}, {"ingredient": "lemon juice"}, {"ingredient": "lemon zest"}, {"ingredient": "chicken broth"}, {"ingredient": "dried thyme"}, {"ingredient": "dried rosemary"}, {"ingredient": "honey"}],
+    [{"made": "the chicken", "step": 1}, {"made": "the sauce", "step": 2}]
+  ],
+  "pad-thai": [
+    [{"ingredient": "rice noodles"}, {"ingredient": "tamarind paste"}, {"ingredient": "fish sauce"}, {"ingredient": "sugar"}],
+    [{"ingredient": "vegetable oil"}, {"ingredient": "shrimp"}, {"ingredient": "eggs"}],
+    [{"made": "the noodles", "step": 1}, {"ingredient": "garlic cloves"}, {"made": "the sauce", "step": 1}],
+    [{"ingredient": "bean sprouts"}, {"ingredient": "green onions"}, {"ingredient": "peanuts"}, {"ingredient": "lime"}]
+  ],
+  "pate-chinois": [
+    [{"ingredient": "potatoes"}, {"ingredient": "butter"}, {"ingredient": "milk"}, {"ingredient": "salt", "shared": true}, {"unlisted": "pepper"}],
+    [{"ingredient": "ground beef"}, {"ingredient": "onion"}, {"ingredient": "salt", "shared": true}, {"unlisted": "pepper"}],
+    [{"made": "the beef", "step": 2}, {"ingredient": "canned creamed corn"}, {"ingredient": "canned whole kernel corn"}, {"made": "the mash", "step": 1}],
+    []
+  ],
+  "laotian-grilled-chicken": [
+    [{"ingredient": "lemongrass stalks"}, {"ingredient": "galangal or ginger"}, {"ingredient": "garlic cloves"}, {"ingredient": "fish sauce"}, {"ingredient": "oyster sauce"}, {"ingredient": "sugar"}, {"ingredient": "sesame oil"}],
+    [{"ingredient": "chicken pieces"}, {"made": "the marinade", "step": 1}],
+    [{"made": "the marinade", "step": 1}],
+    [{"ingredient": "fresh cilantro"}]
+  ],
+  "poke-bowl": [
+    [{"ingredient": "sushi-grade ahi tuna"}, {"ingredient": "soy sauce"}, {"ingredient": "sesame oil"}, {"ingredient": "rice vinegar"}, {"ingredient": "sriracha"}],
+    [{"ingredient": "cooked sushi rice"}],
+    [{"made": "the tuna", "step": 1}, {"ingredient": "avocado"}, {"ingredient": "edamame"}, {"ingredient": "cucumber"}, {"made": "the rice", "step": 2}, {"ingredient": "green onions"}, {"ingredient": "sesame seeds"}, {"made": "the marinade", "step": 1}]
+  ],
+  "miso-ginger-chicken": [
+    [{"ingredient": "white miso paste"}, {"ingredient": "fresh ginger"}, {"ingredient": "garlic cloves"}, {"ingredient": "honey"}, {"ingredient": "soy sauce"}, {"ingredient": "rice vinegar"}, {"ingredient": "sesame oil"}, {"ingredient": "boneless chicken thighs"}],
+    [{"made": "the chicken", "step": 1}],
+    [{"made": "the glaze", "step": 1}, {"ingredient": "sesame seeds"}, {"ingredient": "green onions"}]
+  ],
+  "chicken-satay": [
+    [{"ingredient": "lemongrass"}, {"ingredient": "fish sauce"}, {"ingredient": "turmeric"}, {"ingredient": "sugar"}, {"ingredient": "chicken breasts"}],
+    [{"ingredient": "peanut butter"}, {"ingredient": "coconut milk"}, {"ingredient": "soy sauce"}, {"ingredient": "lime juice"}, {"ingredient": "garlic clove"}, {"ingredient": "sriracha"}],
+    [{"made": "the skewers", "step": 1}, {"made": "the peanut sauce", "step": 2}]
+  ],
+  "chicken-rice-a-roni": [
+    [{"ingredient": "boneless chicken thighs"}, {"ingredient": "paprika"}, {"unlisted": "salt"}, {"unlisted": "pepper"}, {"ingredient": "butter"}, {"ingredient": "olive oil"}],
+    [{"ingredient": "spaghetti"}, {"ingredient": "long-grain white rice"}, {"ingredient": "onion"}, {"ingredient": "garlic cloves"}],
+    [{"ingredient": "chicken broth"}, {"ingredient": "dried thyme"}, {"made": "the chicken", "step": 1}],
+    [{"ingredient": "parsley"}]
+  ],
+  "rocky-road": [
+    [{"ingredient": "dark chocolate chips"}, {"ingredient": "butter"}, {"ingredient": "sweetened condensed milk"}],
+    [{"ingredient": "mini marshmallows"}, {"ingredient": "roasted peanuts or almonds"}],
+    []
+  ],
+  "st-hubert-coleslaw": [
+    [{"ingredient": "green cabbage"}, {"ingredient": "carrot"}],
+    [{"ingredient": "mayonnaise"}, {"ingredient": "white vinegar"}, {"ingredient": "sugar"}, {"ingredient": "celery salt"}, {"ingredient": "onion powder"}],
+    [{"made": "the dressing", "step": 2}, {"made": "the slaw", "step": 1}]
+  ],
+  "corn-blueberry-salad": [
+    [{"ingredient": "corn cobs"}],
+    [{"made": "the corn", "step": 1}, {"ingredient": "fresh blueberries"}, {"ingredient": "red onion"}, {"ingredient": "feta cheese"}, {"ingredient": "fresh cilantro"}],
+    [{"ingredient": "lime juice"}, {"ingredient": "honey"}, {"ingredient": "olive oil"}, {"made": "the salad", "step": 2}]
+  ],
+  "udon-miso-chicken-salad": [
+    [{"ingredient": "white miso paste"}, {"ingredient": "rice vinegar"}, {"ingredient": "soy sauce"}, {"ingredient": "sesame oil"}, {"ingredient": "honey"}],
+    [{"ingredient": "udon noodles"}, {"ingredient": "cooked chicken breast"}, {"ingredient": "red cabbage"}, {"ingredient": "edamame"}, {"ingredient": "shredded carrot"}, {"ingredient": "green onions"}],
+    [{"made": "the dressing", "step": 1}, {"ingredient": "sesame seeds"}]
+  ],
+  "ham-pasta-salad": [
+    [{"ingredient": "rotini pasta"}, {"unlisted": "salt"}],
+    [{"ingredient": "mayonnaise"}, {"ingredient": "sour cream"}, {"ingredient": "white wine vinegar"}, {"ingredient": "dried dill"}, {"unlisted": "salt"}, {"unlisted": "pepper"}],
+    [{"made": "the pasta", "step": 1}, {"ingredient": "diced ham"}, {"ingredient": "cheddar cheese"}, {"ingredient": "cherry tomatoes"}, {"ingredient": "cucumber"}, {"ingredient": "red onion"}, {"ingredient": "green pepper"}, {"made": "the dressing", "step": 2}]
+  ],
+  "laotian-larb": [
+    [{"ingredient": "sticky rice or jasmine rice"}],
+    [{"ingredient": "ground pork"}],
+    [{"made": "the pork", "step": 2}, {"ingredient": "fish sauce"}, {"ingredient": "lime juice"}, {"ingredient": "shallots"}, {"ingredient": "red chili"}, {"ingredient": "sugar"}],
+    [{"ingredient": "fresh mint"}, {"ingredient": "fresh cilantro"}, {"ingredient": "green onions"}, {"made": "the toasted rice powder", "step": 1}]
+  ],
+  "vietnamese-salad": [
+    [{"ingredient": "fish sauce"}, {"ingredient": "lime juice"}, {"ingredient": "sugar"}, {"ingredient": "garlic clove"}, {"ingredient": "red chili"}],
+    [{"ingredient": "rice vermicelli"}, {"ingredient": "cooked chicken breast"}, {"ingredient": "English cucumber"}, {"ingredient": "shredded carrot"}, {"ingredient": "bean sprouts"}, {"ingredient": "fresh mint"}, {"ingredient": "fresh cilantro"}],
+    [{"made": "the dressing", "step": 1}, {"ingredient": "crushed peanuts"}]
+  ],
+  "mediterranean-grilled-salmon": [
+    [{"ingredient": "olive oil"}, {"ingredient": "lemon juice"}, {"ingredient": "garlic cloves"}, {"ingredient": "dried oregano"}, {"ingredient": "dried thyme"}, {"ingredient": "paprika"}, {"ingredient": "salt"}, {"ingredient": "salmon fillets"}],
+    [],
+    [{"ingredient": "capers"}, {"ingredient": "fresh parsley"}]
+  ],
+  "grilled-salmon-peanut-ginger": [
+    [{"ingredient": "soy sauce"}, {"ingredient": "honey"}, {"ingredient": "sesame oil"}, {"ingredient": "salmon fillets"}],
+    [{"ingredient": "peanut butter"}, {"ingredient": "fresh ginger"}, {"ingredient": "garlic clove"}, {"ingredient": "lime juice"}, {"ingredient": "coconut milk"}, {"ingredient": "sriracha"}],
+    [{"made": "the salmon", "step": 1}],
+    [{"made": "the peanut ginger sauce", "step": 2}, {"ingredient": "green onions"}]
+  ],
+  "pork-skewers-yogurt-tomato-sauce": [
+    [{"ingredient": "boneless pork, cubed"}, {"ingredient": "dried oregano"}, {"ingredient": "pepper", "shared": true}, {"ingredient": "olive oil, for brushing", "shared": true}],
+    [{"ingredient": "butter (for the tomato sauce)"}, {"ingredient": "garlic clove, finely chopped"}],
+    [{"ingredient": "puréed fresh tomatoes"}, {"ingredient": "sugar"}, {"ingredient": "cayenne pepper", "shared": true}, {"ingredient": "pepper", "shared": true}],
+    [{"ingredient": "pita breads for souvlaki"}, {"ingredient": "butter, melted (for the pita)"}],
+    [{"made": "the skewers", "step": 1}, {"ingredient": "olive oil, for brushing", "shared": true}],
+    [{"ingredient": "beef stock"}, {"made": "the tomato sauce", "step": 3}, {"made": "the pitas", "step": 4}],
+    [{"made": "the hot beef stock", "step": 6}, {"ingredient": "strained plain or thick Greek yogurt"}, {"made": "the meat", "step": 5}, {"made": "the tomato sauce", "step": 6}, {"ingredient": "pepper", "shared": true}, {"ingredient": "cayenne pepper", "shared": true}]
+  ],
+  "chicken-shawarma": [
+    [{"ingredient": "skinless boneless chicken breasts, sliced"}, {"ingredient": "garlic cloves, crushed"}, {"ingredient": "olive oil"}, {"ingredient": "seven spices seasoning"}, {"unlisted": "pepper"}, {"ingredient": "sea salt"}, {"ingredient": "chili flakes"}, {"ingredient": "lemon, juiced"}],
+    [{"ingredient": "iceberg lettuce, shredded"}, {"ingredient": "chopped fresh parsley"}, {"ingredient": "chopped fresh cilantro (coriander)"}, {"ingredient": "cherry tomatoes, halved"}, {"ingredient": "salt and pepper"}],
+    [{"made": "the chicken and marinade", "step": 1}],
+    [{"ingredient": "lemon juice, to taste"}],
+    [{"ingredient": "Lebanese flatbreads, warmed"}, {"made": "the salad", "step": 2}, {"made": "the chicken", "step": 4}, {"ingredient": "hummus"}]
+  ],
+  "chinese-smashed-cucumber-salad": [
+    [{"ingredient": "English cucumbers (or 4 small Persian cucumbers)"}],
+    [{"ingredient": "salt"}],
+    [{"ingredient": "rice vinegar"}, {"ingredient": "soy sauce"}, {"ingredient": "sesame oil"}, {"ingredient": "sugar"}, {"ingredient": "garlic clove, grated"}, {"made": "the cucumber", "step": 2}],
+    [{"ingredient": "sesame seeds, for topping"}, {"ingredient": "chili flakes or chili oil, optional"}]
+  ],
+  "nam-khao-lao-crispy-rice-salad": [
+    [{"ingredient": "jasmine rice, rinsed"}, {"ingredient": "water"}],
+    [{"ingredient": "egg"}, {"ingredient": "red curry paste"}, {"ingredient": "sugar"}],
+    [{"made": "the cooled rice", "step": 1}, {"made": "the curry egg mixture", "step": 2}, {"ingredient": "dried unsweetened coconut shreds"}, {"ingredient": "lime leaves, minced"}],
+    [{"made": "the rice mixture", "step": 3}],
+    [{"made": "the rice balls", "step": 4}, {"ingredient": "cooking oil, for frying"}],
+    [{"made": "the fried rice balls", "step": 5}, {"ingredient": "fish sauce"}, {"ingredient": "lime, juiced"}, {"ingredient": "salt, to taste"}],
+    [{"ingredient": "cured pork (som moo), diced"}, {"ingredient": "pork skin"}, {"ingredient": "cilantro, diced"}, {"ingredient": "green onion, diced"}, {"ingredient": "roasted peanuts, lightly crushed"}],
+    [{"ingredient": "fried chili, for garnish"}, {"ingredient": "lettuce leaves, for serving"}]
+  ],
+  "maple-garlic-roasted-carrots": [
+    [{"ingredient": "carrots, peeled"}],
+    [{"made": "the carrots", "step": 1}, {"ingredient": "olive oil"}, {"ingredient": "maple syrup"}, {"ingredient": "garlic cloves, minced"}, {"ingredient": "salt"}, {"ingredient": "pepper"}, {"ingredient": "smoked paprika or chili flakes, optional"}],
+    [],
+    [{"ingredient": "lemon juice or cider vinegar, to finish"}]
+  ],
+  "gwangyang-style-bulgogi": [
+    [{"ingredient": "jinjang (dark Korean soy sauce)"}, {"ingredient": "light brown sugar"}, {"ingredient": "rice cooking wine"}, {"ingredient": "minced garlic"}, {"ingredient": "sesame oil"}, {"ingredient": "freshly ground black pepper"}],
+    [],
+    [{"ingredient": "beef sirloin, thinly sliced to 1/8 inch (4 mm) thick"}, {"made": "the soy mixture", "step": 1}],
+    [{"ingredient": "scallion, thinly sliced, or pine nut powder (optional)"}]
+  ],
+  "la-short-rib-gui-la-galbi": [
+    [{"ingredient": "LA-style Korean short ribs"}],
+    [{"ingredient": "Asian pear, peeled (marinade)"}, {"ingredient": "water (marinade)"}, {"ingredient": "jinjang (dark Korean soy sauce) (marinade)"}, {"ingredient": "rice cooking wine (marinade)"}, {"ingredient": "mirin (marinade)"}, {"ingredient": "corn (golden) syrup (marinade)"}, {"ingredient": "light brown sugar (marinade)"}, {"ingredient": "minced garlic (marinade)"}, {"ingredient": "minced scallion (spring onion) (marinade)"}, {"ingredient": "sesame oil (marinade)"}, {"ingredient": "minced fresh ginger (marinade)"}, {"ingredient": "freshly ground black pepper (marinade)"}],
+    [{"made": "the short ribs", "step": 1}, {"made": "the marinade", "step": 2}],
+    [{"made": "the marinated short ribs", "step": 3}],
+    [{"made": "the cooked short ribs", "step": 4}, {"ingredient": "scallion (spring onion), slivered (to finish)"}]
+  ],
+  "doenjang-napa-cabbage-namul-doenjang-baechu-namul": [
+    [{"ingredient": "napa cabbage (Chinese leaf)"}],
+    [{"ingredient": "water (for blanching)"}, {"ingredient": "salt"}, {"made": "the leaves", "step": 1}],
+    [{"made": "the leaves", "step": 2}],
+    [{"ingredient": "doenjang (fermented soybean paste)"}, {"ingredient": "cheongjang (light Korean soy sauce)"}, {"ingredient": "sesame oil"}, {"made": "the shredded cabbage", "step": 3}],
+    [{"ingredient": "sliced scallion (spring onion) (optional)"}]
+  ],
+  "ssamjang-korean-spicy-dipping-sauce": [
+    [{"ingredient": "doenjang (fermented soybean paste)"}, {"ingredient": "gochujang (hot pepper paste)"}, {"ingredient": "stalk green onion, minced"}, {"ingredient": "clove garlic, minced"}, {"ingredient": "chopped onion"}, {"ingredient": "honey (use less or skip to reduce sweetness)"}, {"ingredient": "toasted sesame seeds"}, {"ingredient": "sesame oil"}],
+    [{"made": "the mixture", "step": 1}]
+  ],
+  "gallinas-borrachas-poulet-au-vin-blanc": [
+    [{"ingredient": "large tomatoes, chopped"}],
+    [{"ingredient": "corn oil"}, {"ingredient": "chickens (2 kg each), cut into pieces"}, {"made": "the tomatoes", "step": 1}, {"unlisted": "garlic"}, {"ingredient": "sprigs of parsley, finely chopped"}],
+    [{"ingredient": "chorizo, sliced"}, {"ingredient": "ham, chopped"}, {"ingredient": "dry white wine or sherry vinegar"}],
+    [{"ingredient": "caster sugar"}, {"ingredient": "ground cloves"}, {"ingredient": "ground cinnamon"}, {"ingredient": "black pepper"}, {"ingredient": "ground nutmeg"}, {"ingredient": "raisins"}, {"ingredient": "almonds"}, {"ingredient": "sea salt"}],
+    [{"made": "the chicken", "step": 4}, {"made": "the sauce", "step": 4}]
+  ],
+  "cubes-d-orignal-a-la-mijoteuse": [
+    [{"ingredient": "moose or beef, cubed"}, {"ingredient": "medium carrots, cubed"}, {"ingredient": "medium potatoes, cubed"}, {"ingredient": "medium onion, roughly chopped"}, {"ingredient": "celery stalks"}],
+    [{"ingredient": "red wine"}, {"ingredient": "packet Lipton onion soup mix (39 g)"}, {"ingredient": "can tomato paste (156 ml)"}, {"ingredient": "water"}],
+    [{"made": "the meat", "step": 1}],
+    []
+  ]
+}

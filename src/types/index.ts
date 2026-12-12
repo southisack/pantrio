@@ -39,3 +39,30 @@ export interface MatchedRecipe {
   matchedIngredients: string[]
   missingIngredients: string[]
 }
+
+// data/step-needs.json: what each step uses, keyed by recipe id, one entry list per step.
+export type StepNeedEntry =
+  | { ingredient: string; note?: string; shared?: true }   // a listed ingredient, by its exact name
+  | { unlisted: string }                                   // named in the step, missing from the list
+  | { made: string; step: number }                         // made in an earlier step
+
+export type StepNeedsFile = Record<string, StepNeedEntry[][]>
+
+// One line of a step's list. amount null: the line runs across both columns.
+export interface StepLine {
+  key: string
+  amount: string | null
+  text: string
+}
+
+// One row of the Prep checklist. detail is the line under the name.
+export interface PrepRow {
+  key: string
+  name: string
+  detail: string | null
+}
+
+export interface PrepGroup {
+  title: string
+  rows: PrepRow[]
+}
