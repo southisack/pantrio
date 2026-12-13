@@ -4281,5 +4281,218 @@
       "marieEve": 0,
       "mia": 0
     }
+  },
+  {
+    "id": "chicken-bird-s-nest-crispy-noodle-nest",
+    "name": "Chicken Bird's Nest (Crispy Noodle Nest)",
+    "summary": "Deep-fried wonton noodle nests topped with a chicken and vegetable stir-fry and a glossy chicken broth sauce, the Vietnamese restaurant classic.",
+    "time": 75,
+    "servings": 4,
+    "difficulty": "medium",
+    "mainIngredient": "chicken",
+    "cuisine": "Vietnamese",
+    "tags": [
+      "stir-fry",
+      "noodles",
+      "fried",
+      "company"
+    ],
+    "source": "Hop dans le Wok (Christina Potvin) – christinapotvin.com/nid-doiseau-nid-damour-au-poulet/",
+    "ingredients": [
+      {
+        "name": "chicken (boneless thighs or breasts), for the marinade",
+        "quantity": "300",
+        "unit": "g"
+      },
+      {
+        "name": "garlic clove, minced, for the marinade",
+        "quantity": "1",
+        "unit": ""
+      },
+      {
+        "name": "oyster sauce, for the marinade",
+        "quantity": "1",
+        "unit": "tsp"
+      },
+      {
+        "name": "light soy sauce, for the marinade",
+        "quantity": "1/2",
+        "unit": "tsp"
+      },
+      {
+        "name": "Shaoxing cooking wine, for the marinade",
+        "quantity": "1/2",
+        "unit": "tsp"
+      },
+      {
+        "name": "vegetable oil, for the marinade",
+        "quantity": "1/2",
+        "unit": "tsp"
+      },
+      {
+        "name": "black pepper, for the marinade",
+        "quantity": "1/8",
+        "unit": "tsp"
+      },
+      {
+        "name": "fresh thin wonton-style egg noodles (1 portion = 80 g)",
+        "quantity": "320",
+        "unit": "g"
+      },
+      {
+        "name": "vegetable oil, for deep-frying",
+        "quantity": "",
+        "unit": ""
+      },
+      {
+        "name": "chicken broth, for the main sauce",
+        "quantity": "565",
+        "unit": "ml"
+      },
+      {
+        "name": "potato starch, for the main sauce",
+        "quantity": "2",
+        "unit": "tbsp"
+      },
+      {
+        "name": "oyster sauce, for the main sauce",
+        "quantity": "1/2",
+        "unit": "tbsp"
+      },
+      {
+        "name": "black pepper, for the main sauce",
+        "quantity": "1/8",
+        "unit": "tsp"
+      },
+      {
+        "name": "chicken broth, for the stir-fry sauce",
+        "quantity": "65",
+        "unit": "ml"
+      },
+      {
+        "name": "light soy sauce, for the stir-fry sauce",
+        "quantity": "1",
+        "unit": "tbsp"
+      },
+      {
+        "name": "oyster sauce, for the stir-fry sauce",
+        "quantity": "1",
+        "unit": "tbsp"
+      },
+      {
+        "name": "potato starch, for the stir-fry sauce",
+        "quantity": "1",
+        "unit": "tsp"
+      },
+      {
+        "name": "sugar, for the stir-fry sauce",
+        "quantity": "1/2",
+        "unit": "tsp"
+      },
+      {
+        "name": "minced garlic",
+        "quantity": "1/2",
+        "unit": "tsp"
+      },
+      {
+        "name": "broccoli head, cut into 1-2 inch florets",
+        "quantity": "1/2",
+        "unit": ""
+      },
+      {
+        "name": "water",
+        "quantity": "65",
+        "unit": "ml"
+      },
+      {
+        "name": "medium carrot, sliced on the bias",
+        "quantity": "1",
+        "unit": ""
+      },
+      {
+        "name": "yellow onion, cut into large dice",
+        "quantity": "1/2",
+        "unit": ""
+      },
+      {
+        "name": "red bell pepper, cut into large dice",
+        "quantity": "1/2",
+        "unit": ""
+      },
+      {
+        "name": "white mushrooms, quartered",
+        "quantity": "6-7",
+        "unit": ""
+      },
+      {
+        "name": "baby bok choy (stems and leaves separated)",
+        "quantity": "4",
+        "unit": ""
+      },
+      {
+        "name": "can of baby corn, halved",
+        "quantity": "1/2",
+        "unit": ""
+      },
+      {
+        "name": "sesame oil",
+        "quantity": "1/2",
+        "unit": "tsp"
+      },
+      {
+        "name": "black pepper",
+        "quantity": "1/8",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Cut the chicken into bite-size pieces and mix with the marinade ingredients. Keep in the fridge while you prepare the rest."
+      },
+      {
+        "instruction": "Separate the noodles so they are airy and form a nest in a 6-inch spider strainer. Hold the nest in place with a smaller 3-inch strainer, which also creates the hollow. Heat oil to 375°F (190°C) in a large pot and fry the noodles by submerging both strainers for 8-10 seconds."
+      },
+      {
+        "instruction": "Combine all the main sauce ingredients in a small saucepan and heat over medium-high. Remove from the heat once the sauce has thickened."
+      },
+      {
+        "instruction": "In a wok over medium heat, add a little oil and cook the chicken through, then remove it."
+      },
+      {
+        "instruction": "Add a little more oil and sauté the garlic for 15-30 seconds."
+      },
+      {
+        "instruction": "Raise the heat to medium-high, add the broccoli and 1/4 cup of water, and cook 2 minutes."
+      },
+      {
+        "instruction": "Add the carrot and cook 2 minutes."
+      },
+      {
+        "instruction": "Add the bell pepper and onion and cook 1 minute."
+      },
+      {
+        "instruction": "Add the bok choy stems and baby corn and cook 2 more minutes."
+      },
+      {
+        "instruction": "Add the mushrooms and bok choy leaves and cook 2 minutes."
+      },
+      {
+        "instruction": "Stir the stir-fry sauce and add it to the wok. Mix well while bringing it to a boil."
+      },
+      {
+        "instruction": "Once the sauce has thickened, add the chicken back to the vegetables and stir for 1 minute."
+      },
+      {
+        "instruction": "Turn off the heat and finish with a touch of sesame oil and a pinch of black pepper."
+      },
+      {
+        "instruction": "To serve, put a generous portion of chicken and vegetables (with their sauce) on a nest and pour the main sauce generously over the top."
+      }
+    ],
+    "ratings": {
+      "johnny": 0,
+      "marieEve": 0,
+      "mia": 0
+    }
   }
 ]
