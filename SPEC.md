@@ -1,31 +1,44 @@
 # SPEC.md — Pantrio v1
 
+Updated 2026-12-10 to match the app. Earlier versions described a text input with chips and a separate results page; those were replaced (see DECISIONS D4 and the feature digests in `factory/features/`).
+
 ## What Is Pantrio
 
-Pantrio is a web app that turns the ingredients you have into recipes you can actually make tonight. You tell it what's in your fridge, it finds the best matches from a curated recipe directory, and you cook.
+Pantrio is a web app that turns the ingredients you have into recipes you can actually make tonight. You tell it what you have, it finds recipes that use it from a curated recipe directory, and you cook.
 
 No accounts. No AI-generated content. No friction. Just tell it what you have, get real recipes back.
+
+## Who It's For
+
+**One main cook.** They choose the recipe and cook it; the rest of the family eats. Design for them first.
+
+They open the app:
+- **to browse for ideas**, without knowing what they want
+- **before groceries**, choosing what to make so they know what to buy
+- **while cooking**, with the phone on the counter and busy hands
+
+**Two ways in.** The main cook also asks an assistant, through the MCP endpoint, and today that is how they use Pantrio most. It suits knowing what you want. The app has to be just as good at the other two jobs: **browsing**, and **cooking from a recipe**. Both matter equally.
 
 ---
 
 ## Core Loop
 
 ```
-Input → Match → Browse → Cook
+Pick → Match → Browse → Cook
 ```
 
-1. User opens app → lands on ingredient input screen
-2. User types in what they have (add one at a time or paste a comma-separated list)
-3. App scores every recipe in the directory against the ingredient list
-4. Results screen shows recipes ranked by match percentage
-5. User taps a recipe → sees full recipe detail
-6. User cooks. Done.
+1. User opens the app and lands on the landing menu, beside a carousel of featured recipes
+2. User picks what they have from a short fixed menu: proteins, starches, and "sides"
+3. App finds every recipe that uses at least one of the picks
+4. Results appear on the same page, as a list of recipes
+5. User selects a recipe and sees the full recipe in a panel beside the list (a modal sheet on a phone)
+6. User starts cooking: gets everything out on a Prep checklist, then follows one step per page, each with what it uses and how much.
 
 ---
 
 ## Platform
 
-- **Target:** Web (desktop + mobile browser)
+- **Target:** Web (desktop + mobile browser), mostly used on a phone
 - **Framework:** Next.js (App Router)
 - **Deployment:** Vercel
 
@@ -33,75 +46,56 @@ Input → Match → Browse → Cook
 
 ## Recipe Directory
 
-- Curated JSON file — not AI-generated
-- Target size: fewer than 100 recipes to start
+- Curated JSON file, not AI-generated
+- Target size: fewer than 100 recipes
 - Lives at `/data/recipes.json`
-- Every recipe is hand-authored and intentional — quality over quantity
+- Every recipe is hand-authored and intentional. Quality over quantity
+- Recipes can be added through the authenticated MCP endpoint, which validates them and commits the file to the repo (DECISIONS P5)
+- What each step uses is a second hand-authored file, `data/step-needs.json` (DECISIONS A7). A recipe with no entry still cooks, showing its whole list at every step
 
 ---
 
 ## Matching Algorithm
 
 - Normalize all ingredient names to lowercase before comparison
-- For each recipe, calculate: **matched ingredients ÷ total recipe ingredients = match score**
-- Sort results by match score descending
-- Show match score on each recipe card (e.g. "You have 5 of 7 ingredients")
-- Hide recipes where match score is below 30% — not useful to show
+- A recipe ingredient matches a pick if either name contains the other
+- A recipe shows if it matches at least one pick. With no picks, every recipe shows
+- Results are not ranked (DECISIONS P3)
+- "Sides" is a category, not an ingredient: it matches every recipe tagged `side`
 
 ---
 
 ## Screens
 
-### 1. Ingredient Input Screen
-The entry point. Ingredient-first design.
+### 1. Landing and ingredient menu (`/`)
+The entry point. Ingredient-first.
 
-**States:**
-- Default: input field active, empty ingredient list
-- Ingredients added: list of chips/tags showing what's been entered, clear CTA to find recipes
-- Empty submit: user tries to find recipes with no ingredients entered
+- A menu in three groups: Proteins (chicken, beef, pork, fish), Starches (pasta, rice, potato, noodles) and On the side
+- A carousel of ten featured recipes, slowing on hover
+- A sticky order card lists the picks ("Working with") and takes the user to the results
+- Picks are kept in the URL as `?ingredients=`
+- No typing, no autocomplete, no saved lists
 
-**Behaviors:**
-- User types an ingredient and hits Enter or comma to add it
-- User can also paste a comma-separated list (e.g. "garlic, chicken, lemon") and it splits automatically
-- Each ingredient appears as a removable chip/tag
-- User can remove any ingredient with a single tap/click
-- "Find Recipes" button is only active when at least one ingredient is entered
-- No limit on number of ingredients
+### 2. Results (same page)
+- A list of matching recipes, beside a panel that shows one recipe
+- Each row: name, time, difficulty
+- The arrow keys step through the list; the panel animates in the direction of the move
+- Empty state when nothing matches, written in the TASTE.md voice
+- Moves between the menu and the results use a staggered cascade. Matching is instant and client-side, so there is no loading state
 
-**Explicitly out of scope:**
-- Autocomplete / ingredient suggestions (v1)
-- Saved ingredient lists (v1)
+### 3. Recipe detail (panel or modal)
+- Time, difficulty and servings
+- Ingredients with quantities, as one list
+- Step-by-step instructions
+- A photo, with a fallback image if one is missing
+- A "Start cooking" bar at its foot
 
----
-
-### 2. Recipe Results Screen
-Shows matched recipes ranked by how many ingredients the user has.
-
-**States:**
-- Results: list of recipe cards sorted by match score
-- Empty: no recipes matched above the 30% threshold
-- (No loading state — matching is instant, client-side)
-
-**Behaviors:**
-- Each recipe card shows: name, match score ("5 of 7 ingredients"), estimated time, difficulty
-- Cards sorted by match score — highest first
-- Tapping a card navigates to Recipe Detail
-- User can go back and adjust ingredients
-- "Missing" ingredients are not shown on the card (shown in detail view)
-
----
-
-### 3. Recipe Detail Screen
-Full recipe for the selected result.
-
-**States:**
-- Content loaded (no async — data comes from the JSON directory)
-
-**Behaviors:**
-- Shows full ingredient list with quantities — ingredients the user has are visually distinguished from ones they're missing
-- Shows step-by-step instructions
-- Shows estimated time, difficulty, servings
-- User can go back to results
+### 4. Cooking (same page)
+- Prep: everything to get out, grouped by the step that first needs it, ticked off
+- One page per step: the instruction, then what it uses with amounts
+- A step bar to move between Prep and the steps, and a Done page
+- Full screen on a phone; in the recipe panel on desktop results
+- The place is in the URL, so a reload keeps it. Leaving partway asks first
 
 ---
 
@@ -109,37 +103,30 @@ Full recipe for the selected result.
 
 ```json
 {
-  "id": "string",
+  "id": "kebab-case-string",
   "name": "string",
-  "description": "string",
-  "time": "string",
+  "summary": "string",
+  "time": 45,
+  "servings": 4,
   "difficulty": "easy | medium | hard",
-  "servings": 2,
-  "tags": ["string"],
-  "ingredients": [
-    {
-      "name": "string",
-      "quantity": "string",
-      "unit": "string"
-    }
-  ],
-  "steps": ["string"]
+  "ingredients": [{ "name": "string", "quantity": "string", "unit": "string" }],
+  "steps": [{ "instruction": "string" }],
+  "ratings": { "johnny": 0, "marieEve": 0, "mia": 0 },
+  "mainIngredient": "optional",
+  "tags": ["optional, e.g. side"],
+  "cuisine": "optional",
+  "source": "optional",
+  "image": "optional"
 }
 ```
+
+`src/lib/validateRecipes.ts` is the authority on the shape; run `npm run validate:recipes`.
 
 ---
 
 ## Navigation Structure
 
-```
-Ingredient Input Screen
-    ↓ (find recipes)
-Recipe Results Screen
-    ↓ (select recipe)
-Recipe Detail Screen
-```
-
-Linear flow. No tabs. No persistent nav.
+One page. The menu and the results swap in place, and the selected recipe opens in a panel or modal. The URL carries the picks, and while cooking the recipe, the step and the ticks. No tabs and no persistent nav.
 
 ---
 
@@ -164,6 +151,6 @@ Linear flow. No tabs. No persistent nav.
 
 ## Error Handling Principles
 
-- No API calls means no async errors in the main flow
-- The only "error" state is an empty match result — handle it as its own state with personality (see TASTE.md)
-- Form validation (empty ingredient list) should feel human, not like a validation error
+- The app's pages make no API calls, so there are no async errors in the main flow
+- The only "error" state is an empty match result. Handle it as its own state with personality (see TASTE.md)
+- The MCP endpoint is the one place with real errors (bad secret, invalid recipe, a changed file). It returns clear messages to the assistant calling it

@@ -2,7 +2,7 @@
 
 ## What Is This Project
 
-Pantrio is a web app that takes the ingredients you have and finds the best matching recipes from a curated directory. Built by a solo designer-developer using Claude Code as the primary coding tool.
+Pantrio is a web app that takes the ingredients you have and finds recipes that use them in a curated directory. Built by a solo designer-developer using Claude Code as the primary coding tool.
 
 Read SPEC.md for full product definition and screen specs.
 Read TASTE.md for brand direction and aesthetic constraints before touching any UI.
@@ -17,7 +17,7 @@ Read TASTE.md for brand direction and aesthetic constraints before touching any 
 - **Styling:** Tailwind CSS
 - **Language:** TypeScript
 - **Data:** Static JSON recipe directory (`/data/recipes.json`)
-- **AI:** None in v1
+- **AI:** None in v1. The one API route is the MCP endpoint for adding recipes (DECISIONS P5, A6)
 
 ---
 
@@ -26,21 +26,22 @@ Read TASTE.md for brand direction and aesthetic constraints before touching any 
 ```
 /app
   layout.tsx               ← Root layout (fonts, global styles)
-  page.tsx                 ← Ingredient Input screen
-  /results
-    page.tsx               ← Recipe Results screen
-  /recipe
-    /[id]
-      page.tsx             ← Recipe Detail screen
+  page.tsx                 ← landing menu, results and recipe detail, all on one page
+  /v2                      ← ignore: an old test. Never read, change or mention it (or any other v2 folder) unless the owner does
+  /api/mcp/[secret]        ← MCP endpoint: search and add recipes
   globals.css
 
 /data
   recipes.json             ← Curated recipe directory (source of truth)
+  step-needs.json          ← what each step uses (DECISIONS A7)
 
 /src
   /components              ← Shared UI components
   /lib
     matchRecipes.ts        ← Ingredient matching algorithm
+    cookbook.ts, github.ts, validateRecipes.ts  ← the MCP add-recipe flow
+    stepNeeds.ts, validateStepNeeds.ts  ← step needs
+    useCooking.ts          ← cooking: the place in the URL, back button, keys
   /types
     index.ts               ← Shared TypeScript types
 
@@ -98,7 +99,7 @@ PROGRESS.md                ← Current build status
 - Do not use inline styles — Tailwind only
 - Do not write placeholder copy like "Loading..." or "No results found" — check TASTE.md for voice
 - Do not skip empty states — every screen that can have zero results needs one
-- Do not call any external APIs — all data is local
+- Do not call external APIs from the app's pages. All view-time data is local. The MCP endpoint is the only server route (DECISIONS A6)
 - Do not generate UI that looks like a health app, SaaS dashboard, or recipe blog
 
 ---

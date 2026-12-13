@@ -1,83 +1,43 @@
 # PROGRESS.md — Pantrio
 
-## How to Use This File
-
-Update this file at the end of every coding session. Read this at the start of each session to know where things stand. Be specific — "started" is not useful, "built but not wired to store" is.
-
----
+Describes what exists right now. Rewritten 2026-12-10 from the code and git history; the earlier text described the March build and had drifted. For how each part came to be, see `factory/features/` and `context/PRODUCT-MAP.md`.
 
 ## Current Status
 
-**Phase:** Core UI complete — ingredient picker, recipe grid, recipe detail all built and polished
-**Last updated:** 2026-11-04
-**Last session summary:** Major redesign of ingredient picker — replaced text input + chip system with a 2×4 grid of big square cards (proteins row + starches row). Added press animation (scale-down + starburst impact lines on select), hover yellow fill, and smooth transitions. Switched display font to Orelega One, added Outfit as UI font for buttons/links/inputs. Added family star ratings (Johnny, Marie-Eve, Mia) to recipe detail pages. Loaded all 51 family cookbook recipes into data/recipes.json. Fixed all olive/green color tokens to pure black. Added hatch shadow and fade-up animation utilities. Removed unused results page and IngredientInput component — filtering now happens inline on the home page.
+**The app:** at `/`.
+**Last meaningful change:** 2026-12-12, cooking steps (feature 010), live with the rewritten recipe descriptions and two new photos.
+**Recipes:** 48 in `data/recipes.json`, validated by `npm run validate:recipes`.
 
----
+## What is built
 
-## Build Checklist
+- **Landing menu and carousel** (`/`): ingredient menu (proteins, starches, sides) beside a carousel of ten featured recipes; an order card lists the picks.
+- **Results**: a list of recipes that match any pick, in file order, beside a recipe panel, with cascade transitions; a modal sheet on a phone. Picks persist in `?ingredients=`.
+- **Matching**: the home page uses `recipeMatchesPick`, with "sides" as a category. `matchRecipes` (scoring) is used only by the MCP search, with no minimum score.
+- **Recipe detail**: time, difficulty, servings, summary (panel only), ingredients, steps, photo.
+- **Cooking** (feature 010): "Start cooking" under a recipe opens a Prep checklist grouped by step, then one page per step with what it uses and how much, then Done. The page, the ticks and the step live in the address, so a reload keeps the place. What each step uses is in `data/step-needs.json`, for 39 of the 48 recipes; the rest cook unmapped, with the whole list at every step.
+- **Recipe photos**: generated locally in a cobalt studio style, 5:3, saved to `public/icons/<id>.jpg`.
+- **Cookbook data and validation**: `data/recipes.json`, `data/step-needs.json`, `src/lib/validateRecipes.ts`, `src/lib/validateStepNeeds.ts`, `scripts/validate-recipes.mjs` (`npm run validate:recipes` checks both files).
+- **MCP endpoint** (`/api/mcp/<secret>`): search, get and add recipes; add commits the JSON to the repo.
+- **Design system**: written in `context/DESIGN.md`, tokens in `tailwind.config.ts`.
 
-### Foundation
-- [x] Next.js project initialized (with TypeScript, Tailwind, App Router)
-- [x] Folder structure created (`/app`, `/data`, `/src/components`, `/src/lib`, `/src/types`)
-- [x] `tailwind.config.ts` updated with design tokens (colors, fonts, spacing)
-- [x] `globals.css` set up with font imports, hatch shadow, fade-up and impact burst animations
-- [x] TypeScript strict mode configured
-- [x] `/src/types/index.ts` — `Recipe`, `RecipeIngredient`, `RecipeRatings`, `Difficulty` types
+## Design tokens
 
-### Matching Logic
-- [x] Ingredient filtering — inline on home page via `useMemo`, toggleable by ingredient category
-- [x] Normalization (lowercase) applied to both selected ingredients and recipe data
-- [x] Filtered results update instantly on toggle — no navigation required
-- [x] URL sync — selected ingredients persisted to `?ingredients=` query param
-
-### Screen: Ingredient Input + Recipe Grid (`/app/page.tsx`)
-- [x] 2×4 grid of ingredient cards — Row 1: proteins (chicken, beef, pork, fish), Row 2: starches (pasta, rice, potato, noodles)
-- [x] Cards: white bg → yellow hover, yellow fill + scale-down when selected
-- [x] Starburst impact animation on card select (radiating lines from center)
-- [x] Recipe count label with brand copy ("All 51. Take your pick." / "X recipes. Start somewhere.")
-- [x] Recipe grid — 4-column on xl, 3-col lg, 2-col sm, 1-col mobile
-- [x] Cards with hatch shadow, hover translate to cover shadow
-- [x] Fade-up animation on grid when filter changes
-- [x] Empty state — "Nothing matched." / "Either your fridge is very sparse or very unusual."
-- [x] Clicking a card navigates to `/recipe/[id]` (with ingredients in URL if filtered)
-
-### Screen: Recipe Detail (`/app/recipe/[id]/page.tsx`)
-- [x] Reads recipe ID from URL params
-- [x] Full ingredient list — matched (GOT IT) vs missing (NEED IT)
-- [x] Step-by-step instructions
-- [x] Time, difficulty, servings shown
-- [x] Family star ratings — Johnny, Marie-Eve, Mia (0 = "Not yet rated")
-- [x] Back navigation to home
-
-### Recipe Directory (`/data/recipes.json`)
-- [x] 51 family cookbook recipes — full schema with ingredients, steps, ratings
-- [x] Schema: id, name, summary, time, servings, difficulty, ingredients, steps, ratings
-
----
-
-## Design Tokens (current)
-
-| Token | Value | Usage |
-|---|---|---|
-| `zinc-50` | `#FFEA59` | Yellow — page background, selected card fill, hover fill |
-| `zinc-100` | `#FFF9B0` | Lighter yellow |
-| `zinc-950` / `black` | `#000000` | Borders, body text, shadows |
-| Font display | Orelega One | Headlines |
-| Font sans | Space Grotesk | Body, data labels |
-| Font ui | Outfit | Buttons, links, inputs |
-
----
+Source of truth is `tailwind.config.ts`. Yellow is `#FFE63B`. Typefaces (loaded in `app/layout.tsx`): Fraunces (display), Inter Tight (body and UI), Space Mono (small labels).
 
 ## Known Issues
 
-- Star ratings for all 51 recipes are set to 0 (not yet rated) — needs the family to actually rate them
-- No image support — recipe cards and detail pages are text-only
+- No tests.
+- The featured-recipe carousel is a hard-coded list of ids in `src/lib/ingredients.ts`.
+- The default style in `scripts/generate-images.mjs` is the old one; pass the style from `context/PHOTOS.md`.
+- Keyboard focus has no style of its own.
+- Mobile layout has not had a review pass at phone width, except the cooking screens.
+- 9 recipes have no step needs (Al Pastor Pork, Pizza Dough, Napa Cabbage & Leek Spicy Chicken Rice Porridge, Doenjang-Marinated Pork Gui, Cucumber Saengchae, Bean Sprout Namul, Spinach Namul, Korean BBQ Spread, Vietnamese Lemongrass Roast Chicken), and a recipe added through the assistant arrives with none.
+- On a 360 × 664 phone, some mapped steps need a scroll to see their last lines (LA Galbi step 2 the most); only a half-cut line shows there is more.
+- Two quick taps on the step arrow skip a step.
+- A cooking link opened in a fresh tab: ×, then back from the recipe, leaves Pantrio without asking, and the place is lost.
+- The step-needs check does not catch a full amount used in two steps.
 
----
+## Next
 
-## Next Session — Start Here
-
-1. **Rate the recipes** — fill in Johnny, Marie-Eve, Mia scores in `data/recipes.json`
-2. **Mobile layout pass** — screens work but haven't been reviewed at phone width
-3. **Deploy to Vercel**
-4. ~~Consider adding more ingredient categories~~ Done: "On the side" > "sides" on the picker (2026-11-04). It is a category, not an ingredient: it shows every recipe tagged `side` in data/recipes.json, plus whatever the ingredient picks match. Tagged so far: pickles, coleslaw, corn-blueberry salad, love salad, smashed cucumber salad. Tag new sides with `side` and they appear.
+1. **More ways to choose a recipe**: cuisine, mood or meal type, dish type (DECISIONS P8). What the owner wants most. It starts with labels: of 48 recipes, 30 have no cuisine and 27 have no tags, and the tags there are mix cuisines, diets and cooking methods.
+2. Mobile layout pass, against `context/QUALITY.md`, except the cooking screens.
