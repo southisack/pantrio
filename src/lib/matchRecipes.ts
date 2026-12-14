@@ -1,3 +1,4 @@
+import { cuisineOf } from '@/src/lib/cuisines'
 import { SIDES, SIDE_TAG } from '@/src/lib/ingredients'
 import type { Recipe, MatchedRecipe } from '@/src/types'
 
@@ -12,6 +13,18 @@ export function recipeMatchesPick(recipe: Recipe, pick: string): boolean {
     const name = ingredient.name.toLowerCase()
     return name.includes(term) || term.includes(name)
   })
+}
+
+// Whether a recipe belongs in the results: in the cuisine (if one is picked) and matching any pick (if there are any).
+export function recipeMatches(recipe: Recipe, cuisine: string | null, picks: string[]): boolean {
+  if (cuisine !== null && cuisineOf(recipe) !== cuisine) return false
+  return picks.length === 0 || picks.some(pick => recipeMatchesPick(recipe, pick))
+}
+
+// The picks no recipe of that cuisine matches, in the order they were picked.
+export function picksUnusedIn(cuisine: string, picks: string[], recipes: Recipe[]): string[] {
+  const inCuisine = recipes.filter(recipe => cuisineOf(recipe) === cuisine)
+  return picks.filter(pick => !inCuisine.some(recipe => recipeMatchesPick(recipe, pick)))
 }
 
 export function matchRecipes(

@@ -5,11 +5,15 @@ import { cascadeStep } from '@/src/lib/cascade'
 import { difficultyLabel, formatTime } from '@/src/lib/ingredients'
 import type { Recipe } from '@/src/types'
 
-export function RecipeList({ recipes, activeId, onSelect, onBack }: {
+// The results list with its back link, headline and line, at every width.
+export function RecipeList({ recipes, activeId, onSelect, onBack, backLabel, title, line }: {
   recipes: Recipe[]
   activeId: string | null
   onSelect: (recipeId: string) => void
   onBack: () => void
+  backLabel: string
+  title: string
+  line: string
 }) {
   // Keep the active row visible when it changes (e.g. stepping with the arrow keys).
   const activeRowRef = useRef<HTMLButtonElement>(null)
@@ -18,13 +22,19 @@ export function RecipeList({ recipes, activeId, onSelect, onBack }: {
   }, [activeId])
 
   return (
-    <div className="cascade-bg-to-white min-w-0 bg-yellow text-black px-4 pb-24 lg:order-1 lg:flex-none lg:w-panel lg:min-w-panel lg:h-screen lg:overflow-y-auto lg:bg-white lg:px-14 lg:pt-11 lg:pb-16 lg:border-r-2 lg:border-black">
+    <div className="cascade-bg-to-white min-w-0 bg-yellow text-black px-4 pt-11 pb-24 lg:order-1 lg:flex-none lg:w-panel lg:min-w-panel lg:h-screen lg:overflow-y-auto lg:bg-white lg:px-14 lg:pb-16 lg:border-r-2 lg:border-black">
       <button
         onClick={onBack}
-        className="cascade-item cascade-d0 hidden lg:block mb-8 font-mono font-bold text-label uppercase text-left hover:opacity-70 transition-opacity"
+        className="cascade-item cascade-d0 block min-h-11 -mt-3 mb-6 font-mono font-bold text-label uppercase text-left hover:opacity-70 transition-opacity"
       >
-        ← Ingredients
+        ← {backLabel}
       </button>
+      <h1 className="cascade-item cascade-d1 mb-hero-gap max-w-lede font-ui font-semibold text-6xl leading-none tracking-tight">
+        {title}
+      </h1>
+      <p className="cascade-item cascade-d2 mb-10 max-w-lede font-ui text-2xl leading-tight">
+        {line}
+      </p>
 
       <div className="bg-white border-2 border-black rounded-card px-5 pt-5 pb-2 lg:p-0 lg:bg-transparent lg:border-0 lg:rounded-none">
 

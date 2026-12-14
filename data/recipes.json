@@ -6,6 +6,7 @@
     "time": 95,
     "servings": 4,
     "difficulty": "medium",
+    "cuisine": "Portuguese",
     "ingredients": [
       {
         "name": "whole chicken",
@@ -75,6 +76,7 @@
     "time": 45,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Greek",
     "ingredients": [
       {
         "name": "pork tenderloin",
@@ -159,6 +161,7 @@
     "time": 25,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Italian",
     "ingredients": [
       {
         "name": "halloumi cheese",
@@ -243,6 +246,7 @@
     "time": 30,
     "servings": 8,
     "difficulty": "easy",
+    "cuisine": "Québécois",
     "tags": [
       "side"
     ],
@@ -342,6 +346,7 @@
     "time": 25,
     "servings": 6,
     "difficulty": "easy",
+    "cuisine": "Italian",
     "ingredients": [
       {
         "name": "penne pasta",
@@ -464,6 +469,7 @@
     "time": 30,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Chinese",
     "ingredients": [
       {
         "name": "ground pork",
@@ -530,6 +536,7 @@
     "time": 35,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Mexican",
     "ingredients": [
       {
         "name": "ground beef",
@@ -626,6 +633,7 @@
     "time": 210,
     "servings": 4,
     "difficulty": "medium",
+    "cuisine": "American",
     "ingredients": [
       {
         "name": "pork back ribs",
@@ -720,6 +728,7 @@
     "time": 30,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "American",
     "ingredients": [
       {
         "name": "sandwich bread slices",
@@ -789,6 +798,7 @@
     "time": 75,
     "servings": 6,
     "difficulty": "medium",
+    "cuisine": "American",
     "ingredients": [
       {
         "name": "pizza dough",
@@ -868,6 +878,7 @@
     "time": 120,
     "servings": 6,
     "difficulty": "medium",
+    "cuisine": "Mexican",
     "ingredients": [
       {
         "name": "pork shoulder",
@@ -957,6 +968,7 @@
     "time": 45,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Greek",
     "ingredients": [
       {
         "name": "bone-in chicken thighs",
@@ -1028,6 +1040,7 @@
     "time": 35,
     "servings": 4,
     "difficulty": "medium",
+    "cuisine": "Thai",
     "ingredients": [
       {
         "name": "rice noodles",
@@ -1117,6 +1130,7 @@
     "time": 90,
     "servings": 8,
     "difficulty": "medium",
+    "cuisine": "Italian",
     "ingredients": [
       {
         "name": "warm water",
@@ -1176,6 +1190,7 @@
     "time": 55,
     "servings": 6,
     "difficulty": "easy",
+    "cuisine": "Québécois",
     "ingredients": [
       {
         "name": "ground beef",
@@ -1245,6 +1260,7 @@
     "time": 60,
     "servings": 4,
     "difficulty": "medium",
+    "cuisine": "Laotian",
     "ingredients": [
       {
         "name": "chicken pieces",
@@ -1319,6 +1335,7 @@
     "time": 25,
     "servings": 2,
     "difficulty": "easy",
+    "cuisine": "Hawaiian",
     "ingredients": [
       {
         "name": "sushi-grade ahi tuna",
@@ -1400,6 +1417,7 @@
     "time": 45,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Japanese",
     "ingredients": [
       {
         "name": "boneless chicken thighs",
@@ -1476,6 +1494,7 @@
     "time": 40,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Thai",
     "ingredients": [
       {
         "name": "chicken breasts",
@@ -1557,6 +1576,7 @@
     "time": 50,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "American",
     "ingredients": [
       {
         "name": "boneless chicken thighs",
@@ -1641,6 +1661,7 @@
     "time": 20,
     "servings": 16,
     "difficulty": "easy",
+    "cuisine": "American",
     "ingredients": [
       {
         "name": "dark chocolate chips",
@@ -1692,6 +1713,7 @@
     "time": 15,
     "servings": 6,
     "difficulty": "easy",
+    "cuisine": "Québécois",
     "tags": [
       "side"
     ],
@@ -1756,6 +1778,7 @@
     "time": 20,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "American",
     "tags": [
       "side"
     ],
@@ -1825,6 +1848,7 @@
     "time": 30,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Japanese",
     "ingredients": [
       {
         "name": "udon noodles",
@@ -1911,6 +1935,7 @@
     "time": 25,
     "servings": 8,
     "difficulty": "easy",
+    "cuisine": "American",
     "ingredients": [
       {
         "name": "rotini pasta",
@@ -1992,6 +2017,7 @@
     "time": 25,
     "servings": 4,
     "difficulty": "medium",
+    "cuisine": "Laotian",
     "ingredients": [
       {
         "name": "ground pork",
@@ -2071,6 +2097,7 @@
     "time": 25,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Vietnamese",
     "ingredients": [
       {
         "name": "rice vermicelli",
@@ -2162,6 +2189,7 @@
     "time": 25,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Greek",
     "ingredients": [
       {
         "name": "salmon fillets",
@@ -2238,6 +2266,7 @@
     "time": 30,
     "servings": 4,
     "difficulty": "easy",
+    "cuisine": "Thai",
     "ingredients": [
       {
         "name": "salmon fillets",
