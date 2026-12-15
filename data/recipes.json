@@ -4523,5 +4523,69 @@
       "marieEve": 0,
       "mia": 0
     }
+  },
+  {
+    "id": "rice-and-vermicelli",
+    "name": "Rice and Vermicelli",
+    "summary": "Basmati rice cooked with vermicelli toasted golden in olive oil and a good hit of cumin, the side that goes under everything.",
+    "time": 27,
+    "servings": 4,
+    "difficulty": "easy",
+    "mainIngredient": "rice",
+    "cuisine": "Lebanese",
+    "tags": [
+      "side",
+      "lebanese"
+    ],
+    "source": "Cookbook (photo p. 103)",
+    "ingredients": [
+      {
+        "name": "basmati rice, rinsed (scant; 10 oz/275 g)",
+        "quantity": "1 1/2",
+        "unit": "cups"
+      },
+      {
+        "name": "olive oil",
+        "quantity": "2",
+        "unit": "tbsp"
+      },
+      {
+        "name": "vermicelli (2 3/4 oz)",
+        "quantity": "70",
+        "unit": "g"
+      },
+      {
+        "name": "ground cumin",
+        "quantity": "2",
+        "unit": "tsp"
+      },
+      {
+        "name": "salt",
+        "quantity": "3",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Put the rice into a heatproof bowl, pour in hot water to cover, and let soak for 10 minutes, then drain."
+      },
+      {
+        "instruction": "Heat the oil in a saucepan, add the vermicelli, and cook, stirring occasionally, for a few minutes until golden."
+      },
+      {
+        "instruction": "Add the rice, cumin, and salt and continue to cook, stirring constantly, for 2 minutes."
+      },
+      {
+        "instruction": "Pour in generous 2 cups (18 fl oz/500 ml) hot water and stir, then cover and cook for 10 minutes until all the liquid has been absorbed."
+      },
+      {
+        "instruction": "Serve immediately."
+      }
+    ],
+    "ratings": {
+      "johnny": 0,
+      "marieEve": 0,
+      "mia": 0
+    }
   }
 ]
